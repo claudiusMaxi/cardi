@@ -1,0 +1,135 @@
+{
+  "required": "This field is required",
+  "email": "Please enter a valid email address",
+  "password": "Password must be at least 8 characters long",
+  "passwordConfirm": "Passwords do not match",
+  "phone": "Please enter a valid phone number",
+  "url": "Please enter a valid URL",
+  "number": "Please enter a valid number",
+  "integer": "Please enter a valid integer",
+  "date": "Please enter a valid date",
+  "time": "Please enter a valid time",
+  "min": "Minimum value is {{min}}",
+  "max": "Maximum value is {{max}}",
+  "minLength": "Minimum length is {{min}} characters",
+  "maxLength": "Maximum length is {{max}} characters",
+  "pattern": "Please match the required format",
+  "unique": "This value must be unique",
+  "exists": "This value already exists",
+  "fileSize": "File size must not exceed {{size}}",
+  "fileType": "File type not allowed",
+  "imageFormat": "Please upload a valid image file",
+  "range": "Value must be between {{min}} and {{max}}",
+  "future": "Date must be in the future",
+  "past": "Date must be in the past",
+  "alphanumeric": "Only letters and numbers are allowed",
+  "alpha": "Only letters are allowed",
+  "numeric": "Only numbers are allowed",
+  "noSpaces": "Spaces are not allowed",
+  "noSpecialChars": "Special characters are not allowed",
+  "strongPassword": "Password must contain at least one uppercase letter, one lowercase letter, one number, and one special character",
+  "creditCard": "Please enter a valid credit card number",
+  "postalCode": "Please enter a valid postal code",
+  "ssn": "Please enter a valid social security number",
+  "custom": {
+    "name": {
+      "required": "Name is required",
+      "minLength": "Name must be at least 2 characters",
+      "maxLength": "Name must not exceed 50 characters",
+      "pattern": "Name can only contain letters, spaces, hyphens, and apostrophes"
+    },
+    "email": {
+      "required": "Email address is required",
+      "invalid": "Please enter a valid email address",
+      "exists": "This email is already registered",
+      "notFound": "No account found with this email"
+    },
+    "password": {
+      "required": "Password is required",
+      "minLength": "Password must be at least 8 characters",
+      "maxLength": "Password must not exceed 128 characters",
+      "weak": "Password is too weak",
+      "noMatch": "Passwords do not match",
+      "current": "Please enter your current password",
+      "incorrect": "Current password is incorrect"
+    },
+    "company": {
+      "required": "Company name is required",
+      "minLength": "Company name must be at least 2 characters",
+      "maxLength": "Company name must not exceed 100 characters"
+    },
+    "title": {
+      "required": "Job title is required",
+      "minLength": "Job title must be at least 2 characters",
+      "maxLength": "Job title must not exceed 100 characters"
+    },
+    "phone": {
+      "invalid": "Please enter a valid phone number",
+      "format": "Please use format: +1 (555) 123-4567"
+    },
+    "website": {
+      "invalid": "Please enter a valid website URL",
+      "protocol": "URL must start with http:// or https://"
+    },
+    "bio": {
+      "maxLength": "Bio must not exceed 500 characters"
+    },
+    "address": {
+      "maxLength": "Address must not exceed 200 characters"
+    },
+    "socialMedia": {
+      "twitter": "Please enter a valid Twitter URL",
+      "linkedin": "Please enter a valid LinkedIn URL",
+      "github": "Please enter a valid GitHub URL",
+      "instagram": "Please enter a valid Instagram URL",
+      "facebook": "Please enter a valid Facebook URL"
+    },
+    "template": {
+      "required": "Please select a template"
+    },
+    "file": {
+      "required": "Please select a file",
+      "size": "File size must not exceed {{size}}MB",
+      "type": "File type must be {{types}}",
+      "dimensions": "Image dimensions must be at least {{width}}x{{height}} pixels",
+      "aspectRatio": "Image must have the correct aspect ratio"
+    },
+    "color": {
+      "invalid": "Please enter a valid color value"
+    },
+    "language": {
+      "required": "Please select a language",
+      "invalid": "Selected language is not supported"
+    },
+    "timezone": {
+      "required": "Please select a timezone",
+      "invalid": "Selected timezone is not valid"
+    },
+    "currency": {
+      "required": "Please select a currency",
+      "invalid": "Selected currency is not supported"
+    },
+    "terms": {
+      "required": "You must accept the Terms of Service"
+    },
+    "privacy": {
+      "required": "You must accept the Privacy Policy"
+    },
+    "gdpr": {
+      "required": "You must consent to data processing"
+    },
+    "age": {
+      "required": "You must be at least 13 years old",
+      "minimum": "You must be at least {{min}} years old"
+    },
+    "captcha": {
+      "required": "Please complete the captcha",
+      "invalid": "Captcha verification failed"
+    },
+    "otp": {
+      "required": "Please enter the verification code",
+      "invalid": "Invalid verification code",
+      "expired": "Verification code has expired"
+    }
+  }
+}

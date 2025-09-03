@@ -1,0 +1,140 @@
+{
+  "title": "My Business Cards",
+  "subtitle": "Manage and share your digital business cards",
+  "createNew": "Create New Card",
+  "editCard": "Edit Business Card",
+  "createCard": "Create New Business Card",
+  "cardCreated": "Business card created successfully",
+  "cardUpdated": "Business card updated successfully",
+  "cardDeleted": "Business card deleted successfully",
+  "noCards": "No cards yet",
+  "noCardsDescription": "Create your first business card to get started sharing your professional information.",
+  "createFirstCard": "Create Your First Card",
+  "searchCards": "Search cards...",
+  "filterCards": "Filter cards",
+  "sortCards": "Sort cards",
+  "viewModes": {
+    "grid": "Grid view",
+    "list": "List view"
+  },
+  "filters": {
+    "all": "All Cards",
+    "active": "Active Only",
+    "inactive": "Inactive Only"
+  },
+  "sorting": {
+    "date": "Sort by Date",
+    "name": "Sort by Name",
+    "company": "Sort by Company"
+  },
+  "actions": {
+    "edit": "Edit",
+    "delete": "Delete",
+    "share": "Share",
+    "view": "View",
+    "duplicate": "Duplicate",
+    "activate": "Activate",
+    "deactivate": "Deactivate",
+    "toggleStatus": "Toggle Status"
+  },
+  "fields": {
+    "name": "Full Name",
+    "title": "Job Title",
+    "company": "Company",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "website": "Website",
+    "address": "Address",
+    "bio": "Professional Bio",
+    "template": "Template",
+    "status": "Status",
+    "created": "Created",
+    "lastModified": "Last Modified"
+  },
+  "placeholders": {
+    "name": "John Doe",
+    "title": "Software Engineer",
+    "company": "Tech Company Inc.",
+    "email": "john@example.com",
+    "phone": "+1 (555) 123-4567",
+    "website": "https://www.example.com",
+    "address": "123 Main St, City, State 12345",
+    "bio": "Tell people about yourself, your expertise, and what you do...",
+    "twitter": "https://twitter.com/username",
+    "linkedin": "https://linkedin.com/in/username",
+    "github": "https://github.com/username",
+    "instagram": "https://instagram.com/username",
+    "facebook": "https://facebook.com/username"
+  },
+  "sections": {
+    "basicInfo": "Basic Information",
+    "contactInfo": "Contact Information",
+    "socialMedia": "Social Media",
+    "bio": "Professional Bio",
+    "template": "Template",
+    "settings": "Settings",
+    "preview": "Preview"
+  },
+  "templates": {
+    "select": "Select Template",
+    "preview": "Preview Template",
+    "minimalist": "Minimalist",
+    "corporate": "Corporate",
+    "creative": "Creative",
+    "darkMode": "Dark Mode",
+    "glassMorphism": "Glass Morphism",
+    "classic": "Classic",
+    "tech": "Tech",
+    "nature": "Nature"
+  },
+  "sharing": {
+    "shareCard": "Share Business Card",
+    "shareVia": "Share via",
+    "copyLink": "Copy Link",
+    "linkCopied": "Link copied to clipboard",
+    "qrCode": "QR Code",
+    "downloadQr": "Download QR Code",
+    "socialShare": "Social Share",
+    "emailShare": "Email Share",
+    "publicUrl": "Public URL"
+  },
+  "settings": {
+    "activeStatus": "Active Status",
+    "activeDescription": "Make this card publicly accessible",
+    "publicCard": "Public Card",
+    "publicDescription": "Allow this card to be found in search results",
+    "analytics": "Analytics",
+    "analyticsDescription": "Track views and interactions"
+  },
+  "validation": {
+    "nameRequired": "Name is required",
+    "titleRequired": "Job title is required",
+    "companyRequired": "Company is required",
+    "emailRequired": "Email address is required",
+    "emailInvalid": "Please enter a valid email address",
+    "phoneInvalid": "Please enter a valid phone number",
+    "websiteInvalid": "Please enter a valid website URL",
+    "bioTooLong": "Bio must be less than 500 characters",
+    "templateRequired": "Please select a template"
+  },
+  "confirmations": {
+    "deleteCard": "Are you sure you want to delete this card? This action cannot be undone.",
+    "deleteCardTitle": "Delete Business Card",
+    "activateCard": "Are you sure you want to activate this card?",
+    "deactivateCard": "Are you sure you want to deactivate this card?"
+  },
+  "stats": {
+    "totalCards": "Total Cards",
+    "activeCards": "Active Cards",
+    "views": "Views",
+    "shares": "Shares",
+    "clicks": "Clicks",
+    "impressions": "Impressions"
+  },
+  "empty": {
+    "noCardsFound": "No cards found",
+    "noCardsFoundDescription": "Try adjusting your search or filter criteria.",
+    "noTemplates": "No templates available",
+    "noTemplatesDescription": "Templates will be loaded shortly."
+  }
+}

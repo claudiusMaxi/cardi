@@ -1,0 +1,135 @@
+{
+  "title": "Dashboard",
+  "subtitle": "Überblick über Ihre Visitenkarten und Aktivitäten",
+  "welcome": "Willkommen zurück, {{name}}!",
+  "quickActions": "Schnellaktionen",
+  "recentActivity": "Aktuelle Aktivität",
+  "analytics": "Analysen",
+  "overview": "Überblick",
+  "stats": {
+    "totalCards": "Karten insgesamt",
+    "activeCards": "Aktive Karten",
+    "totalViews": "Aufrufe insgesamt",
+    "totalShares": "Geteilte insgesamt",
+    "thisMonth": "Dieser Monat",
+    "lastMonth": "Letzter Monat",
+    "growth": "Wachstum",
+    "decline": "Rückgang"
+  },
+  "cards": {
+    "myCards": "Meine Karten",
+    "viewAll": "Alle Karten anzeigen",
+    "createNew": "Neue Karte erstellen",
+    "recentCards": "Aktuelle Karten",
+    "popularCards": "Beliebte Karten",
+    "noCards": "Sie haben noch keine Karten",
+    "createFirst": "Erstellen Sie Ihre erste Karte, um zu beginnen"
+  },
+  "activity": {
+    "cardViewed": "{{cardName}} wurde angesehen",
+    "cardShared": "{{cardName}} wurde geteilt",
+    "cardCreated": "{{cardName}} wurde erstellt",
+    "cardUpdated": "{{cardName}} wurde aktualisiert",
+    "cardDeleted": "{{cardName}} wurde gelöscht",
+    "profileUpdated": "Profil wurde aktualisiert",
+    "noActivity": "Keine aktuelle Aktivität",
+    "viewAll": "Alle Aktivitäten anzeigen"
+  },
+  "quickActions": {
+    "createCard": "Karte erstellen",
+    "editProfile": "Profil bearbeiten",
+    "viewTemplates": "Vorlagen anzeigen",
+    "manageCards": "Karten verwalten",
+    "shareCards": "Karten teilen",
+    "viewAnalytics": "Analysen anzeigen"
+  },
+  "charts": {
+    "viewsOverTime": "Aufrufe über Zeit",
+    "sharesOverTime": "Geteilte über Zeit",
+    "cardPerformance": "Karten-Performance",
+    "deviceBreakdown": "Geräte-Aufschlüsselung",
+    "locationBreakdown": "Standort-Aufschlüsselung",
+    "referrerBreakdown": "Referrer-Aufschlüsselung"
+  },
+  "insights": {
+    "title": "Einblicke",
+    "topPerformingCard": "Beste Karte",
+    "mostViewedCard": "Meist angesehene Karte",
+    "mostSharedCard": "Meist geteilte Karte",
+    "peakActivity": "Spitzenaktivitätszeit",
+    "averageViews": "Durchschnittliche Aufrufe pro Karte",
+    "conversionRate": "Teilen-Konversionsrate"
+  },
+  "trends": {
+    "title": "Trends",
+    "viewTrend": "Aufrufe-Trend",
+    "shareTrend": "Teilen-Trend",
+    "engagementTrend": "Engagement-Trend",
+    "up": "{{percent}}% mehr als im letzten Zeitraum",
+    "down": "{{percent}}% weniger als im letzten Zeitraum",
+    "noChange": "Keine Änderung zum letzten Zeitraum"
+  },
+  "filters": {
+    "timeRange": "Zeitraum",
+    "today": "Heute",
+    "yesterday": "Gestern",
+    "last7Days": "Letzte 7 Tage",
+    "last30Days": "Letzte 30 Tage",
+    "last90Days": "Letzte 90 Tage",
+    "thisMonth": "Dieser Monat",
+    "lastMonth": "Letzter Monat",
+    "thisYear": "Dieses Jahr",
+    "lastYear": "Letztes Jahr",
+    "custom": "Benutzerdefinierter Bereich"
+  },
+  "onboarding": {
+    "title": "Erste Schritte",
+    "subtitle": "Vervollständigen Sie diese Schritte, um das Beste aus Cardi herauszuholen",
+    "steps": {
+      "createCard": {
+        "title": "Ihre erste Karte erstellen",
+        "description": "Entwerfen Sie eine professionelle Visitenkarte",
+        "action": "Karte erstellen"
+      },
+      "customizeProfile": {
+        "title": "Profil anpassen",
+        "description": "Fügen Sie Ihr Foto und persönliche Details hinzu",
+        "action": "Profil bearbeiten"
+      },
+      "shareCard": {
+        "title": "Karte teilen",
+        "description": "Beginnen Sie das Networking mit Ihrer digitalen Karte",
+        "action": "Karte teilen"
+      },
+      "exploreTemplates": {
+        "title": "Vorlagen erkunden",
+        "description": "Entdecken Sie verschiedene Design-Optionen",
+        "action": "Vorlagen anzeigen"
+      }
+    },
+    "progress": "{{completed}} von {{total}} abgeschlossen",
+    "complete": "Abschließen",
+    "skip": "Vorerst überspringen"
+  },
+  "tips": {
+    "title": "Tipps & Tricks",
+    "cardDesign": "Verwenden Sie kontrastreiche Farben für bessere Lesbarkeit",
+    "socialMedia": "Fügen Sie Social-Media-Links hinzu, um das Engagement zu steigern",
+    "qrCode": "Verwenden Sie QR-Codes für einfaches Teilen bei Veranstaltungen",
+    "analytics": "Überprüfen Sie die Analysen, um Ihr Publikum zu verstehen",
+    "updates": "Halten Sie Ihre Informationen regelmäßig aktuell"
+  },
+  "notifications": {
+    "title": "Benachrichtigungen",
+    "viewAll": "Alle anzeigen",
+    "markAllRead": "Alle als gelesen markieren",
+    "noNotifications": "Keine neuen Benachrichtigungen",
+    "types": {
+      "cardView": "Karten-Aufruf",
+      "cardShare": "Karten-Teilen",
+      "profileUpdate": "Profil-Update",
+      "systemUpdate": "System-Update",
+      "security": "Sicherheitswarnung"
+    }
+  }
+}

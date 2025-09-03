@@ -1,0 +1,140 @@
+{
+  "title": "Meine Visitenkarten",
+  "subtitle": "Verwalten und teilen Sie Ihre digitalen Visitenkarten",
+  "createNew": "Neue Karte erstellen",
+  "editCard": "Visitenkarte bearbeiten",
+  "createCard": "Neue Visitenkarte erstellen",
+  "cardCreated": "Visitenkarte erfolgreich erstellt",
+  "cardUpdated": "Visitenkarte erfolgreich aktualisiert",
+  "cardDeleted": "Visitenkarte erfolgreich gelöscht",
+  "noCards": "Noch keine Karten",
+  "noCardsDescription": "Erstellen Sie Ihre erste Visitenkarte, um mit dem Teilen Ihrer beruflichen Informationen zu beginnen.",
+  "createFirstCard": "Ihre erste Karte erstellen",
+  "searchCards": "Karten suchen...",
+  "filterCards": "Karten filtern",
+  "sortCards": "Karten sortieren",
+  "viewModes": {
+    "grid": "Rasteransicht",
+    "list": "Listenansicht"
+  },
+  "filters": {
+    "all": "Alle Karten",
+    "active": "Nur aktive",
+    "inactive": "Nur inaktive"
+  },
+  "sorting": {
+    "date": "Nach Datum sortieren",
+    "name": "Nach Name sortieren",
+    "company": "Nach Unternehmen sortieren"
+  },
+  "actions": {
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "share": "Teilen",
+    "view": "Ansehen",
+    "duplicate": "Duplizieren",
+    "activate": "Aktivieren",
+    "deactivate": "Deaktivieren",
+    "toggleStatus": "Status umschalten"
+  },
+  "fields": {
+    "name": "Vollständiger Name",
+    "title": "Berufsbezeichnung",
+    "company": "Unternehmen",
+    "email": "E-Mail-Adresse",
+    "phone": "Telefonnummer",
+    "website": "Website",
+    "address": "Adresse",
+    "bio": "Berufliche Biografie",
+    "template": "Vorlage",
+    "status": "Status",
+    "created": "Erstellt",
+    "lastModified": "Zuletzt geändert"
+  },
+  "placeholders": {
+    "name": "Max Mustermann",
+    "title": "Softwareentwickler",
+    "company": "Tech Unternehmen GmbH",
+    "email": "max@beispiel.de",
+    "phone": "+49 (0) 123 456789",
+    "website": "https://www.beispiel.de",
+    "address": "Musterstraße 123, 12345 Musterstadt",
+    "bio": "Erzählen Sie den Menschen von sich, Ihrer Expertise und was Sie tun...",
+    "twitter": "https://twitter.com/benutzername",
+    "linkedin": "https://linkedin.com/in/benutzername",
+    "github": "https://github.com/benutzername",
+    "instagram": "https://instagram.com/benutzername",
+    "facebook": "https://facebook.com/benutzername"
+  },
+  "sections": {
+    "basicInfo": "Grundlegende Informationen",
+    "contactInfo": "Kontaktinformationen",
+    "socialMedia": "Soziale Medien",
+    "bio": "Berufliche Biografie",
+    "template": "Vorlage",
+    "settings": "Einstellungen",
+    "preview": "Vorschau"
+  },
+  "templates": {
+    "select": "Vorlage auswählen",
+    "preview": "Vorlage in der Vorschau",
+    "minimalist": "Minimalistisch",
+    "corporate": "Unternehmen",
+    "creative": "Kreativ",
+    "darkMode": "Dunkler Modus",
+    "glassMorphism": "Glas-Morphismus",
+    "classic": "Klassisch",
+    "tech": "Technisch",
+    "nature": "Natur"
+  },
+  "sharing": {
+    "shareCard": "Visitenkarte teilen",
+    "shareVia": "Teilen über",
+    "copyLink": "Link kopieren",
+    "linkCopied": "Link in die Zwischenablage kopiert",
+    "qrCode": "QR-Code",
+    "downloadQr": "QR-Code herunterladen",
+    "socialShare": "In sozialen Medien teilen",
+    "emailShare": "Per E-Mail teilen",
+    "publicUrl": "Öffentliche URL"
+  },
+  "settings": {
+    "activeStatus": "Aktiver Status",
+    "activeDescription": "Diese Karte öffentlich zugänglich machen",
+    "publicCard": "Öffentliche Karte",
+    "publicDescription": "Diese Karte in Suchergebnissen finden lassen",
+    "analytics": "Analysen",
+    "analyticsDescription": "Aufrufe und Interaktionen verfolgen"
+  },
+  "validation": {
+    "nameRequired": "Name ist erforderlich",
+    "titleRequired": "Berufsbezeichnung ist erforderlich",
+    "companyRequired": "Unternehmen ist erforderlich",
+    "emailRequired": "E-Mail-Adresse ist erforderlich",
+    "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+    "phoneInvalid": "Bitte geben Sie eine gültige Telefonnummer ein",
+    "websiteInvalid": "Bitte geben Sie eine gültige Website-URL ein",
+    "bioTooLong": "Biografie muss weniger als 500 Zeichen haben",
+    "templateRequired": "Bitte wählen Sie eine Vorlage aus"
+  },
+  "confirmations": {
+    "deleteCard": "Sind Sie sicher, dass Sie diese Karte löschen möchten? Diese Aktion kann nicht rückgängig gemacht werden.",
+    "deleteCardTitle": "Visitenkarte löschen",
+    "activateCard": "Sind Sie sicher, dass Sie diese Karte aktivieren möchten?",
+    "deactivateCard": "Sind Sie sicher, dass Sie diese Karte deaktivieren möchten?"
+  },
+  "stats": {
+    "totalCards": "Karten insgesamt",
+    "activeCards": "Aktive Karten",
+    "views": "Aufrufe",
+    "shares": "Geteilte",
+    "clicks": "Klicks",
+    "impressions": "Impressionen"
+  },
+  "empty": {
+    "noCardsFound": "Keine Karten gefunden",
+    "noCardsFoundDescription": "Versuchen Sie, Ihre Such- oder Filterkriterien anzupassen.",
+    "noTemplates": "Keine Vorlagen verfügbar",
+    "noTemplatesDescription": "Vorlagen werden in Kürze geladen."
+  }
+}

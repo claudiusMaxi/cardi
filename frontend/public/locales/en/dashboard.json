@@ -1,0 +1,135 @@
+{
+  "title": "Dashboard",
+  "subtitle": "Overview of your business cards and activity",
+  "welcome": "Welcome back, {{name}}!",
+  "quickActions": "Quick Actions",
+  "recentActivity": "Recent Activity",
+  "analytics": "Analytics",
+  "overview": "Overview",
+  "stats": {
+    "totalCards": "Total Cards",
+    "activeCards": "Active Cards",
+    "totalViews": "Total Views",
+    "totalShares": "Total Shares",
+    "thisMonth": "This Month",
+    "lastMonth": "Last Month",
+    "growth": "Growth",
+    "decline": "Decline"
+  },
+  "cards": {
+    "myCards": "My Cards",
+    "viewAll": "View All Cards",
+    "createNew": "Create New Card",
+    "recentCards": "Recent Cards",
+    "popularCards": "Popular Cards",
+    "noCards": "You don't have any cards yet",
+    "createFirst": "Create your first card to get started"
+  },
+  "activity": {
+    "cardViewed": "{{cardName}} was viewed",
+    "cardShared": "{{cardName}} was shared",
+    "cardCreated": "{{cardName}} was created",
+    "cardUpdated": "{{cardName}} was updated",
+    "cardDeleted": "{{cardName}} was deleted",
+    "profileUpdated": "Profile was updated",
+    "noActivity": "No recent activity",
+    "viewAll": "View All Activity"
+  },
+  "quickActions": {
+    "createCard": "Create Card",
+    "editProfile": "Edit Profile",
+    "viewTemplates": "View Templates",
+    "manageCards": "Manage Cards",
+    "shareCards": "Share Cards",
+    "viewAnalytics": "View Analytics"
+  },
+  "charts": {
+    "viewsOverTime": "Views Over Time",
+    "sharesOverTime": "Shares Over Time",
+    "cardPerformance": "Card Performance",
+    "deviceBreakdown": "Device Breakdown",
+    "locationBreakdown": "Location Breakdown",
+    "referrerBreakdown": "Referrer Breakdown"
+  },
+  "insights": {
+    "title": "Insights",
+    "topPerformingCard": "Top Performing Card",
+    "mostViewedCard": "Most Viewed Card",
+    "mostSharedCard": "Most Shared Card",
+    "peakActivity": "Peak Activity Time",
+    "averageViews": "Average Views per Card",
+    "conversionRate": "Share Conversion Rate"
+  },
+  "trends": {
+    "title": "Trends",
+    "viewTrend": "View trend",
+    "shareTrend": "Share trend",
+    "engagementTrend": "Engagement trend",
+    "up": "Up {{percent}}% from last period",
+    "down": "Down {{percent}}% from last period",
+    "noChange": "No change from last period"
+  },
+  "filters": {
+    "timeRange": "Time Range",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "last7Days": "Last 7 days",
+    "last30Days": "Last 30 days",
+    "last90Days": "Last 90 days",
+    "thisMonth": "This month",
+    "lastMonth": "Last month",
+    "thisYear": "This year",
+    "lastYear": "Last year",
+    "custom": "Custom range"
+  },
+  "onboarding": {
+    "title": "Get Started",
+    "subtitle": "Complete these steps to make the most of Cardi",
+    "steps": {
+      "createCard": {
+        "title": "Create Your First Card",
+        "description": "Design a professional business card",
+        "action": "Create Card"
+      },
+      "customizeProfile": {
+        "title": "Customize Your Profile",
+        "description": "Add your photo and personal details",
+        "action": "Edit Profile"
+      },
+      "shareCard": {
+        "title": "Share Your Card",
+        "description": "Start networking with your digital card",
+        "action": "Share Card"
+      },
+      "exploreTemplates": {
+        "title": "Explore Templates",
+        "description": "Discover different design options",
+        "action": "View Templates"
+      }
+    },
+    "progress": "{{completed}} of {{total}} completed",
+    "complete": "Complete",
+    "skip": "Skip for now"
+  },
+  "tips": {
+    "title": "Tips & Tricks",
+    "cardDesign": "Use high contrast colors for better readability",
+    "socialMedia": "Add social media links to increase engagement",
+    "qrCode": "Use QR codes for easy sharing at events",
+    "analytics": "Check analytics to understand your audience",
+    "updates": "Keep your information updated regularly"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "viewAll": "View All",
+    "markAllRead": "Mark All as Read",
+    "noNotifications": "No new notifications",
+    "types": {
+      "cardView": "Card View",
+      "cardShare": "Card Share",
+      "profileUpdate": "Profile Update",
+      "systemUpdate": "System Update",
+      "security": "Security Alert"
+    }
+  }
+}

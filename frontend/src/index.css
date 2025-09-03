@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Fira+Code:wght@300;400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply backdrop-blur-xl bg-white/10 border border-white/20 rounded-2xl shadow-xl;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-blue-500 to-blue-600 text-white px-6 py-2.5 rounded-lg font-medium transition-all duration-200 hover:from-blue-600 hover:to-blue-700 hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0;
+  }
+  
+  .btn-secondary {
+    @apply bg-white/10 backdrop-blur-sm text-gray-700 border border-gray-200 px-6 py-2.5 rounded-lg font-medium transition-all duration-200 hover:bg-white/20 hover:border-gray-300;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200 bg-white/50 backdrop-blur-sm;
+  }
+  
+  .card-shadow {
+    @apply shadow-lg hover:shadow-2xl transition-shadow duration-300;
+  }
+  
+  /* PWA specific animations */
+  .animate-slide-in-right {
+    animation: slideInRight 0.3s ease-out;
+  }
+  
+  .animate-slide-in-up {
+    animation: slideInUp 0.3s ease-out;
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse 3s ease-in-out infinite;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* PWA Install button styles */
+.install-button {
+  background: linear-gradient(45deg, #3b82f6, #8b5cf6);
+  transition: all 0.3s ease;
+}
+
+.install-button:hover {
+  background: linear-gradient(45deg, #2563eb, #7c3aed);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
+}
+
+/* Offline mode styles */
+.offline-mode {
+  filter: grayscale(0.3);
+  opacity: 0.9;
+}
+
+.offline-mode .glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Accessibility classes */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.focus\:not-sr-only:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: inherit;
+  margin: inherit;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
+
+/* High contrast mode */
+.high-contrast,
+.high-contrast * {
+  background: #fff !important;
+  color: #000 !important;
+  border-color: #000 !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+}
+
+.high-contrast .btn-primary {
+  background: #000 !important;
+  color: #fff !important;
+  border: 3px solid #000 !important;
+}
+
+.high-contrast .btn-secondary {
+  background: #fff !important;
+  color: #000 !important;
+  border: 3px solid #000 !important;
+}
+
+.high-contrast .glass-card {
+  background: #fff !important;
+  border: 3px solid #000 !important;
+  backdrop-filter: none !important;
+}
+
+.high-contrast a {
+  color: #0000ee !important;
+  text-decoration: underline !important;
+}
+
+.high-contrast a:visited {
+  color: #551a8b !important;
+}
+
+/* Reduced motion */
+.reduce-motion,
+.reduce-motion * {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Large text */
+.large-text {
+  font-size: 120% !important;
+  line-height: 1.6 !important;
+}
+
+.large-text h1 { font-size: 2.5rem !important; }
+.large-text h2 { font-size: 2rem !important; }
+.large-text h3 { font-size: 1.75rem !important; }
+.large-text h4 { font-size: 1.5rem !important; }
+.large-text h5 { font-size: 1.25rem !important; }
+.large-text h6 { font-size: 1.125rem !important; }
+
+/* Enhanced focus indicators */
+.focus-visible button:focus-visible,
+.focus-visible input:focus-visible,
+.focus-visible textarea:focus-visible,
+.focus-visible select:focus-visible,
+.focus-visible a:focus-visible,
+.focus-visible [tabindex]:focus-visible {
+  outline: 3px solid #2563eb !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 5px rgba(37, 99, 235, 0.2) !important;
+}
+
+/* Screen reader optimized */
+.screen-reader-optimized .glass-card {
+  background: rgba(255, 255, 255, 0.98) !important;
+  border: 1px solid #d1d5db !important;
+}
+
+.screen-reader-optimized button,
+.screen-reader-optimized input,
+.screen-reader-optimized select {
+  border: 2px solid #374151 !important;
+}
+
+/* Color blind friendly palette */
+.color-blind-friendly {
+  --blue: #0173b2;
+  --orange: #de8f05;
+  --green: #029e73;
+  --red: #d55e00;
+  --purple: #cc78bc;
+  --brown: #ca9161;
+  --pink: #fbafe4;
+  --gray: #949494;
+}
+
+.color-blind-friendly .bg-blue-500 { background-color: var(--blue) !important; }
+.color-blind-friendly .bg-blue-600 { background-color: var(--blue) !important; }
+.color-blind-friendly .text-blue-500 { color: var(--blue) !important; }
+.color-blind-friendly .text-blue-600 { color: var(--blue) !important; }
+.color-blind-friendly .border-blue-500 { border-color: var(--blue) !important; }
+
+.color-blind-friendly .bg-green-500 { background-color: var(--green) !important; }
+.color-blind-friendly .text-green-500 { color: var(--green) !important; }
+
+.color-blind-friendly .bg-red-500 { background-color: var(--red) !important; }
+.color-blind-friendly .text-red-500 { color: var(--red) !important; }
+
+/* Font size classes */
+.font-normal { font-size: 100%; }
+.font-large { font-size: 125%; }
+.font-extra-large { font-size: 150%; }
+
+/* High contrast mode for accessibility */
+@media (prefers-contrast: high) {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.95);
+    border: 2px solid #000;
+  }
+  
+  .btn-primary {
+    background: #000;
+    border: 2px solid #000;
+    color: #fff;
+  }
+  
+  .btn-secondary {
+    background: #fff;
+    border: 2px solid #000;
+    color: #000;
+  }
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .animate-gradient,
+  .animate-float,
+  .animate-pulse-slow,
+  .animate-slide-in-right,
+  .animate-slide-in-up {
+    animation: none;
+  }
+  
+  .card-shadow {
+    transition: none;
+  }
+  
+  .btn-primary,
+  .btn-secondary {
+    transition: none;
+  }
+}
+
+/* Focus indicators for accessibility */
+.focus\:ring-accessibility:focus {
+  ring-width: 3px;
+  ring-color: #2563eb;
+  ring-offset-width: 2px;
+}
+
+/* Print styles for business cards */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    width: 3.5in;
+    height: 2in;
+    border: 1px solid #000;
+    margin: 0.25in;
+  }
+}

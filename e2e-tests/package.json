@@ -1,0 +1,30 @@
+{
+  "name": "cardflow-e2e-tests",
+  "version": "1.0.0",
+  "description": "End-to-end tests for CardFlow Digital Business Card Platform",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx @cucumber/cucumber-js",
+    "test:debug": "cucumber-js --fail-fast",
+    "test:headless": "cucumber-js --format json:reports/cucumber_report.json",
+    "test:parallel": "cucumber-js --parallel 2",
+    "report": "node generate-report.js"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^10.8.0",
+    "playwright": "^1.46.0",
+    "expect": "^29.7.0",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "cucumber-html-reporter": "^7.1.1",
+    "@types/node": "^20.5.9"
+  },
+  "keywords": [
+    "e2e",
+    "cucumber",
+    "playwright",
+    "testing"
+  ]
+}
